@@ -1,0 +1,13 @@
+ServiceID,ServiceName,ServiceCategory,Price
+1,Classic Manicure,Nail Care,50
+2,Gel Pedicure,Nail Care,40
+3,Swedish Massage,Massage,65
+4,Eyebrow Threading,Beauty,25
+5,Basic Haircut,Hair Styling,35
+6,Aromatherapy Facial,Skincare,90
+7,Deep Tissue Massage,Massage,80
+8,Hot Stone Massage,Massage,150
+9,Balayage,Hair Coloring,55
+10,Hydrating Facial,Skincare,75
+11,Waxing (Full Leg),Beauty,70
+12,Spa Package (Deluxe),Packages,120
